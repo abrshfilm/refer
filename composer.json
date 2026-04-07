@@ -1,0 +1,11 @@
+{
+    "name": "telegram-earning-bot",
+    "description": "Telegram Earning Bot",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    },
+    "config": {
+        "allow-plugins": false
+    }
+}
